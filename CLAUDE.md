@@ -2,6 +2,8 @@
 
 An HTTP brokerage layer for AI agents. Sits between development agents (Claude Code, Cursor) and target services (Stripe, GitHub, etc.), proxying requests and injecting credentials so agents never see raw keys or tokens. Typically deployed to a remote host that agents reach over the network.
 
+**This is the Cronocide-maintained fork** (`github.com/Cronocide/agent-vault`). Infisical stopped maintaining upstream `Infisical/agent-vault` in October 2026. The fork's defining feature is the HashiCorp Vault credential store ([internal/hashicorp/](internal/hashicorp/)); keep it working above all else. Merge upstream `main` in when compatible. Don't reintroduce upstream's deprecation or "use Infisical Agent Vault" notices, and never copy code from Infisical's `ee/`-licensed directories.
+
 ## Build, run, test
 
 ```bash

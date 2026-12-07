@@ -22,7 +22,7 @@
     }
   },
   "banner": {
-    "content": "**Standalone Agent Vault is no longer maintained.** Agent Vault is now part of [Infisical](https://infisical.com/docs/documentation/platform/agent-vault/overview), which is also open source and self-hostable.",
+    "content": "**Agent Vault is maintained by [Cronocide](https://github.com/Cronocide/agent-vault).** This open-source fork continues the original Infisical project, built to work with HashiCorp Vault credential stores.",
     "dismissible": false
   },
   "integrations": {

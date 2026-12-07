@@ -1,27 +1,21 @@
 # Security Policy
 
+This repository is the Cronocide-maintained fork of Agent Vault. Infisical no longer maintains the original `Infisical/agent-vault` project, and its vulnerability disclosure program does not cover this fork.
+
 ## Reporting a vulnerability
 
 **Please do not open a public GitHub issue for a security problem.**
 
-Report it through our vulnerability disclosure policy at <https://infisical.com/vulnerability-disclosure>.
+Report it privately through GitHub: go to the repository's [Security tab](https://github.com/Cronocide/agent-vault/security) and choose **Report a vulnerability** ([direct link](https://github.com/Cronocide/agent-vault/security/advisories/new)).
 
 Please include what you found, where, how to reproduce it, what an attacker could achieve, and how you would like to be credited.
 
-## Scope and safe harbour
-
-The full scope of the program, along with our safe harbour and coordinated disclosure terms, is set out in the policy linked above.
-
 ## Rewards
 
-**This is a vulnerability disclosure program, not a bug bounty.** It offers acknowledgement and public credit rather than payment.
-
-Infisical's paid bug bounty is a separate **private, invitation-only program** covering Infisical Cloud. It is not open to public submissions, and reports made through this repository are not eligible for its rewards. Strong reports here are a good route to an invitation.
+There is no bug bounty. Reporters are acknowledged and credited publicly once a fix ships, unless they prefer otherwise.
 
 ## Supported versions
 
-Security fixes ship in the latest release. Keep your Agent Vault installation updated proactively so you pick them up.
+Security fixes land on the latest commit of the maintained branch. Keep your Agent Vault installation updated so you pick them up.
 
-## General security contact
-
-For compliance documentation, security questionnaires, penetration-test reports and SOC 2 requests, use [security@infisical.com](mailto:security@infisical.com). That address is not a vulnerability intake channel.
+Infisical's prebuilt releases (the `get.agent-vault.dev` install script and the `infisical/agent-vault` Docker images) are no longer updated and will not receive fixes made here.
